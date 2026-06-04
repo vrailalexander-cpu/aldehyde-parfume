@@ -171,7 +171,7 @@ summary:focus-visible{
 .brand{
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   min-width: 200px;
 }
 
@@ -188,7 +188,7 @@ summary:focus-visible{
   font-weight: 600;
   letter-spacing: .2px;
   color: var(--heading);
-  font-size: 12px;
+  font-size: 8px;
 }
 
 .nav{
