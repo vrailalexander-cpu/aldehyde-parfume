@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Альдегіди в парфумерії: що це, які ноти дають, приклади ароматів, роль у композиціях та переваги." />
+  <title>Альдегіди в парфумерії</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Splide (slider) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css"/>
+  <script src="script.js" defer></script>
+</head>
+
+<body class="page">
+  <a class="skip-link" href="#main">Перейти до контенту</a>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <div class="brand" aria-label="Логотип сторінки">
+        <svg class="brand__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3c2.2 0 4 1.8 4 4v2h2.2c.9 0 1.6.7 1.6 1.6V19c0 1.1-.9 2-2 2H6.2c-1.1 0-2-.9-2-2v-8.4C4.2 9.7 5 9 5.8 9H8V7c0-2.2 1.8-4 4-4Z"/>
+          <path d="M9.5 7c0-1.4 1.1-2.5 2.5-2.5S14.5 5.6 14.5 7v2h-5V7Z"/>
+        </svg>
+        <span class="brand__text">Альдегіди в парфумерії</span>
+      </div>
+
+      <!-- Desktop nav -->
+      <nav class="nav" aria-label="Навігація по секціях">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#s1">1. Що таке?</a></li>
+          <li class="nav__item"><a class="nav__link" href="#s2">2. Який аромат?</a></li>
+          <li class="nav__item"><a class="nav__link" href="#s3">3. Популярні</a></li>
+          <li class="nav__item"><a class="nav__link" href="#s4">4. Роль</a></li>
+          <li class="nav__item"><a class="nav__link" href="#s5">5. Приклади</a></li>
+          <li class="nav__item"><a class="nav__link" href="#s6">6. Переваги</a></li>
+          <li class="nav__item"><a class="nav__link" href="#s7">7. Висновок</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Theme toggle (optional) -->
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">
+          Тема: Dark
+        </button>
+
+        <!-- Burger -->
+        <button class="burger" id="burger" type="button" aria-label="Відкрити меню" aria-expanded="false">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Overlay + Mobile menu -->
+    <div class="menu-overlay" id="menuOverlay" hidden></div>
+
+    <aside class="mobile-menu mobile-menu--right" id="mobileMenu" aria-label="Мобільне меню" aria-hidden="true">
+      <div class="mobile-menu__head">
+        <strong class="mobile-menu__title">Меню</strong>
+        <button class="mobile-menu__close" type="button" data-menu-close aria-label="Закрити меню">✕</button>
+      </div>
+
+      <nav class="mobile-menu__nav" aria-label="Навігація для мобільного меню">
+        <a class="mobile-menu__link" href="#s1">1. Що таке альдегіди?</a>
+        <a class="mobile-menu__link" href="#s2">2. Який аромат дають?</a>
+        <a class="mobile-menu__link" href="#s3">3. Найпоширеніші</a>
+        <a class="mobile-menu__link" href="#s4">4. Роль у композиціях</a>
+        <a class="mobile-menu__link" href="#s5">5. Приклади парфумів</a>
+        <a class="mobile-menu__link" href="#s6">6. Переваги</a>
+        <a class="mobile-menu__link" href="#s7">7. Висновок</a>
+      </nav>
+    </aside>
+  </header>
+
+  <!-- Main -->
+  <main class="main" id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__text reveal" data-animate>
+          <h1 class="hero__title" id="hero-title">Альдегіди в парфумерії</h1>
+          <p class="hero__lead">
+            Альдегіди — це ароматичні сполуки, які додають парфумам свіжість, яскравість і унікальний характер.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#s1">Почати</a>
+            <button class="btn btn--ghost" type="button" data-modal-open>Відкрити форму</button>
+            <a class="btn btn--ghost" href="#s5">Приклади ароматів</a>
+          </div>
+        </div>
+
+        <figure class="hero__art reveal" data-animate role="img" aria-label="Декоративна ілюстрація флакону парфуму">
+          <img src="images/8b475fd5-daef-4e36-8e0c-fd914d1f6b12.png">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 1 -->
+    <section class="section section--1" id="s1" aria-labelledby="s1-title">
+      <div class="container section__inner">
+        <div class="section__badge" aria-hidden="true">
+          <span class="section__number">1</span>
+        </div>
+
+        <article class="section__content reveal" data-animate>
+          <header class="section__header">
+            <h2 class="section__title" id="s1-title">Що таке альдегіди?</h2>
+            <p class="section__subtitle">
+              Органічні сполуки з альдегідною групою <strong>–CHO</strong>, помітні навіть у малих концентраціях.
+            </p>
+          </header>
+
+          <div class="grid grid--2">
+            <div class="card card--soft">
+              <h3 class="card__title">Функціональна група</h3>
+              <p class="card__text">
+                У парфумерії альдегіди сприймаються як «іскра» — додають чистоти, повітряності та підсилюють шлейф.
+              </p>
+
+              <div class="card__media" role="img" aria-label="Схема альдегідної групи R-CHO">
+                <svg class="formula" viewBox="0 0 260 140" aria-hidden="true">
+                  <circle cx="130" cy="70" r="52" fill="currentColor" opacity=".10"></circle>
+                  <text x="40" y="78" font-size="26" fill="currentColor" opacity=".75">R</text>
+                  <text x="86" y="78" font-size="26" fill="currentColor" opacity=".75">—</text>
+                  <text x="105" y="78" font-size="26" fill="currentColor" opacity=".75">C</text>
+                  <text x="122" y="52" font-size="18" fill="currentColor" opacity=".75">||</text>
+                  <text x="128" y="30" font-size="26" fill="currentColor" opacity=".75">O</text>
+                  <text x="155" y="78" font-size="26" fill="currentColor" opacity=".75">—</text>
+                  <text x="178" y="78" font-size="26" fill="currentColor" opacity=".75">H</text>
+                </svg>
+              </div>
+            </div>
+
+            <aside class="card card--soft card--aside">
+              <h3 class="card__title">Де застосовують?</h3>
+              <ul class="list list--check">
+                <li class="list__item">У верхніх нотах — для «спалаху» свіжості</li>
+                <li class="list__item">У квіткових букетах — для чистоти та прозорості</li>
+                <li class="list__item">У шипрових/мускусних — для шлейфу й об’єму</li>
+              </ul>
+
+              <details class="details">
+                <summary class="details__summary">Короткий факт</summary>
+                <p class="details__text">
+                  У правильній дозі альдегіди «піднімають» композицію, але надлишок може давати різкість.
+                </p>
+              </details>
+            </aside>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="section section--2" id="s2" aria-labelledby="s2-title">
+      <div class="container section__inner">
+        <div class="section__badge" aria-hidden="true">
+          <span class="section__number">2</span>
+        </div>
+
+        <article class="section__content reveal" data-animate>
+          <header class="section__header">
+            <h2 class="section__title" id="s2-title">Який аромат дають?</h2>
+            <p class="section__subtitle">
+              Альдегіди створюють відчуття <strong>свіжості, чистоти, легкості та «іскристості»</strong>.
+            </p>
+          </header>
+
+          <div class="chips">
+            <div class="chip">
+              <img class="chip__icon" src="images/vecteezy_a-slice-of-lemon-on-a-transparent-background-genereted-ai_49353077.png" aria-hidden="true">
+              <div class="chip__body">
+                <h3 class="chip__title">Цитрусові</h3>
+                <p class="chip__text">Лимонна свіжість і прозорість.</p>
+              </div>
+            </div>
+
+            <div class="chip">
+              <img class="chip__icon" src="images/—Pngtree—pink rose flower_17408230.png" aria-hidden="true">
+              <div class="chip__body">
+                <h3 class="chip__title">Квіткові</h3>
+                <p class="chip__text">Чистий букет та елегантність.</p>
+              </div>
+            </div>
+
+            <div class="chip">
+              <img class="chip__icon" src="images/pngtree-realistic-steel-ball-png-image_11478179.png" aria-hidden="true">
+              <div class="chip__body">
+                <h3 class="chip__title">Металеві</h3>
+                <p class="chip__text">Холодний «дзвін» та стерильність.</p>
+              </div>
+            </div>
+
+            <div class="chip">
+              <img class="chip__icon" src="images/pngtree-grass-green-grass-png-png-image_14616713.png" aria-hidden="true">
+              <div class="chip__body">
+                <h3 class="chip__title">Зелені</h3>
+                <p class="chip__text">Трав’яниста прохолода та легка гірчинка.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="section section--3" id="s3" aria-labelledby="s3-title">
+      <div class="container section__inner">
+        <div class="section__badge" aria-hidden="true">
+          <span class="section__number">3</span>
+        </div>
+
+        <article class="section__content reveal" data-animate>
+          <header class="section__header">
+            <h2 class="section__title" id="s3-title">Найпоширеніші альдегіди</h2>
+            <p class="section__subtitle">Типові приклади інгредієнтів і їхні нюанси.</p>
+          </header>
+
+          <div class="grid grid--2">
+            <div class="card">
+              <h3 class="card__title">Список (коротко)</h3>
+              <ul class="list list--dots">
+                <li class="list__item"><strong>Альфа-альдегід (C10)</strong> — цитрусовий, свіжий</li>
+                <li class="list__item"><strong>Цитраль</strong> — лимонний, трав’янистий</li>
+                <li class="list__item"><strong>Ліліаль</strong> — квітковий, конвалієвий</li>
+                <li class="list__item"><strong>Кумінальдегід</strong> — зелений, пряний</li>
+                <li class="list__item"><strong>Ванілін</strong> — солодкий, ванільний</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3 class="card__title">Візуальні «картки»</h3>
+              <div class="pill-grid" role="list">
+                <div class="pill" role="listitem"><span class="pill__dot" aria-hidden="true"></span> C10 (альфа-альдегід)</div>
+                <div class="pill" role="listitem"><span class="pill__dot" aria-hidden="true"></span> Цитраль</div>
+                <div class="pill" role="listitem"><span class="pill__dot" aria-hidden="true"></span> Ліліаль</div>
+                <div class="pill" role="listitem"><span class="pill__dot" aria-hidden="true"></span> Кумінальдегід</div>
+                <div class="pill" role="listitem"><span class="pill__dot" aria-hidden="true"></span> Ванілін</div>
+              </div>
+
+              <aside class="note" aria-label="Порада">
+                <svg class="note__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2l10 20H2L12 2Z"/>
+                  <path d="M12 9v5M12 18h.01" opacity=".6"/>
+                </svg>
+                <p class="note__text">
+                  Відтінок залежить від дозування та сусідніх нот (мускуси, квіти, цитруси).
+                </p>
+              </aside>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="section section--4" id="s4" aria-labelledby="s4-title">
+      <div class="container section__inner">
+        <div class="section__badge" aria-hidden="true">
+          <span class="section__number">4</span>
+        </div>
+
+        <article class="section__content reveal" data-animate>
+          <header class="section__header">
+            <h2 class="section__title" id="s4-title">Роль у парфумерних композиціях</h2>
+            <p class="section__subtitle">Як альдегіди «склеюють» ноти та підсилюють характер аромату.</p>
+          </header>
+
+          <div class="grid grid--2">
+            <div class="feature-grid">
+              <div class="feature">
+                <img class="feature__icon" src="images/water_PNG50134.png" aria-hidden="true">
+                <h3 class="feature__title">Свіжість зверху</h3>
+                <p class="feature__text">Дають яскравий старт у верхніх нотах.</p>
+              </div>
+
+              <div class="feature">
+                <img class="feature__icon" src="images/pngtree-elegant-pink-perfume-bottle-for-women-clipart-illustration-png-image_20686523.png" aria-hidden="true">
+                <h3 class="feature__title">Гармонія</h3>
+                <p class="feature__text">Поєднують ноти в «цілісне» звучання.</p>
+              </div>
+
+              <div class="feature">
+                <img class="feature__icon" src="images/pngtree-fresh-air-png-image_7207649.png" aria-hidden="true">
+                <h3 class="feature__title">Об’єм і шлейф</h3>
+                <p class="feature__text">Додають «повітря» та виразність композиції.</p>
+              </div>
+            </div>
+
+            <div class="card card--diagram">
+              <h3 class="card__title">Піраміда нот</h3>
+              <div class="diagram" role="img" aria-label="Піраміда: верхні, середні та базові ноти">
+                <svg class="pyramid" viewBox="0 0 250 200" aria-hidden="true">
+                  <path d="M130 20L30 180h200L130 20Z" fill="currentColor" opacity=".12"/>
+                  <path d="M130 20L30 180h200L130 20Z" fill="none" stroke="currentColor" opacity=".35" stroke-width="2"/>
+                  <path d="M55 140h150" stroke="currentColor" opacity=".35" stroke-width="2"/>
+                  <path d="M75 100h110" stroke="currentColor" opacity=".35" stroke-width="2"/>
+                  <text x="130" y="70" text-anchor="middle" font-size="14" fill="currentColor" opacity=".8">Верхні ноти</text>
+                  <text x="130" y="115" text-anchor="middle" font-size="14" fill="currentColor" opacity=".8">Середні ноти</text>
+                  <text x="130" y="165" text-anchor="middle" font-size="14" fill="currentColor" opacity=".8">Базові ноти</text>
+                </svg>
+              </div>
+
+              <p class="card__text">
+                Найчастіше альдегіди працюють у верхньому шарі, але впливають на сприйняття всієї піраміди.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 5 (Slider) -->
+    <section class="section section--5" id="s5" aria-labelledby="s5-title">
+      <div class="container section__inner">
+        <div class="section__badge" aria-hidden="true">
+          <span class="section__number">5</span>
+        </div>
+
+        <article class="section__content reveal" data-animate>
+          <header class="section__header">
+            <h2 class="section__title" id="s5-title">Приклади парфумів з альдегідами</h2>
+          </header>
+
+          <div class="splide" id="perfumeSlider" aria-label="Слайдер прикладів ароматів">
+            <div class="splide__track">
+              <ul class="splide__list">
+                <li class="splide__slide">
+                  <article class="mini-card reveal" data-animate>
+                    <div class="mini-card__icon" aria-hidden="true">
+                      <img src="images/o.40069.jpg">
+                    </div>
+                    <h3 class="mini-card__title">Chanel №5</h3>
+                    <p class="mini-card__text">Альдегіди додають легендарну свіжість та абстрактність.</p>
+                  </article>
+                </li>
+
+                <li class="splide__slide">
+                  <article class="mini-card reveal" data-animate>
+                    <div class="mini-card__icon" aria-hidden="true">
+                      <img src="images/gg1nxue4gqjk.jpg">
+                    </div>
+                    <h3 class="mini-card__title">Dior Miss Dior</h3>
+                    <p class="mini-card__text">Створюють сяючий квітковий акорд і чисте звучання.</p>
+                  </article>
+                </li>
+
+                <li class="splide__slide">
+                  <article class="mini-card reveal" data-animate>
+                    <div class="mini-card__icon" aria-hidden="true">
+                      <img src="images/375x500.33934.jpg">
+                    </div>
+                    <h3 class="mini-card__title">Guerlain Shalimar</h3>
+                    <p class="mini-card__text">Підсилюють цитрусові та шкіряні нюанси у старті.</p>
+                  </article>
+                </li>
+
+                <li class="splide__slide">
+                  <article class="mini-card reveal" data-animate>
+                    <div class="mini-card__icon" aria-hidden="true">
+                      <img src="images/calvin-klein-eternity-for-men.jpg">
+                    </div>
+                    <h3 class="mini-card__title">Calvin Klein Eternity</h3>
+                    <p class="mini-card__text">Дарують чистоту та легкість, «повітряний» шлейф.</p>
+                  </article>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 6 -->
+    <section class="section section--6" id="s6" aria-labelledby="s6-title">
+      <div class="container section__inner">
+        <div class="section__badge" aria-hidden="true">
+          <span class="section__number">6</span>
+        </div>
+
+        <article class="section__content reveal" data-animate>
+          <header class="section__header">
+            <h2 class="section__title" id="s6-title">Переваги альдегідів</h2>
+            <p class="section__subtitle">Чому їх люблять у формулі парфумів.</p>
+          </header>
+
+          <div class="benefits">
+            <div class="benefit">
+              <img class="benefit__icon" src="images/pngtree-red-rose-flower-clipart-illustration-stock-png-image_17162668.png" aria-hidden="true">
+              <h3 class="benefit__title">Сильний ефект у малих дозах</h3>
+              <p class="benefit__text">Економно підсилюють звучання композиції.</p>
+            </div>
+
+            <div class="benefit">
+              <img class="benefit__icon" src="images/champagne-splash-isolated-on-transparent-background-png.webp" aria-hidden="true">
+              <h3 class="benefit__title">Свіжість і легкість</h3>
+              <p class="benefit__text">Додають прозорість, чистоту та «іскру».</p>
+            </div>
+
+            <div class="benefit">
+              <img class="benefit__icon" src="images/jasmine-with-ai-generated-free-png.webp" aria-hidden="true">
+              <h3 class="benefit__title">Універсальність</h3>
+              <p class="benefit__text">Працюють з цитрусами, квітами, мускусами, шипрами.</p>
+            </div>
+
+            <div class="benefit">
+              <img class="benefit__icon" src="images/pngtree-perfume-bottle-png-image_20907669.png" aria-hidden="true">
+              <h3 class="benefit__title">Стабільність</h3>
+              <p class="benefit__text">Допомагають зробити композицію більш «збірною».</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 7 -->
+    <section class="section section--7" id="s7" aria-labelledby="s7-title">
+      <div class="container section__inner">
+        <div class="section__badge" aria-hidden="true">
+          <span class="section__number">7</span>
+        </div>
+
+        <article class="section__content reveal" data-animate>
+          <header class="section__header">
+            <h2 class="section__title" id="s7-title">Висновок</h2>
+            <p class="section__subtitle">Підсумок + форма в модалці + таймер (опційно).</p>
+          </header>
+
+          <div class="grid grid--2">
+            <blockquote class="quote" aria-label="Цитата-висновок">
+              <p class="quote__text">
+                Альдегіди — незамінні інгредієнти в парфумерії, які створюють свіжість, гармонію та роблять кожен аромат особливим.
+              </p>
+              <footer class="quote__footer">— короткий підсумок теми</footer>
+
+              <div class="quote__actions">
+                <button class="btn btn--primary" type="button" data-modal-open>Отримати конспект</button>
+                <a class="btn btn--ghost" href="#top">Вгору</a>
+              </div>
+            </blockquote>
+
+            <div class="card card--soft">
+              <h3 class="card__title">Таймер (опційно)</h3>
+              <p class="card__text">Зворотний відлік до події (працює через `data-countdown`).</p>
+
+              <div class="countdown" data-countdown="2026-12-31T23:59:59+03:00">
+                До події:
+                <span class="countdown__box"><span data-dd>00</span>d</span>
+                <span class="countdown__box"><span data-hh>00</span>h</span>
+                <span class="countdown__box"><span data-mm>00</span>m</span>
+                <span class="countdown__box"><span data-ss>00</span>s</span>
+              </div>
+
+              <p class="helper">
+                Можеш змінити дату в атрибуті <code>data-countdown</code>.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <nav class="footer__nav" aria-label="Навігація у футері">
+        <ul class="footer__list">
+          <li class="footer__item"><a class="footer__link" href="#s1">1</a></li>
+          <li class="footer__item"><a class="footer__link" href="#s2">2</a></li>
+          <li class="footer__item"><a class="footer__link" href="#s3">3</a></li>
+          <li class="footer__item"><a class="footer__link" href="#s4">4</a></li>
+          <li class="footer__item"><a class="footer__link" href="#s5">5</a></li>
+          <li class="footer__item"><a class="footer__link" href="#s6">6</a></li>
+          <li class="footer__item"><a class="footer__link" href="#s7">7</a></li>
+        </ul>
+      </nav>
+
+      <p class="footer__copy">© 2026 • Односторінковий мобільний дизайн: «Альдегіди в парфумерії»</p>
+    </div>
+  </footer>
+
+  <!-- Go TOP -->
+  <button class="go-top" id="goTop" type="button" aria-label="Повернутися нагору">↑</button>
+
+  <!-- Cookie Bar -->
+  <div class="cookie" id="cookieBar" role="dialog" aria-live="polite" aria-label="Cookie повідомлення" hidden>
+    <p class="cookie__text">
+      Ми використовуємо cookies для покращення роботи сайту. Закриття збереже ваш вибір у сховищі.
+    </p>
+    <div class="cookie__actions">
+      <button class="btn btn--primary" id="cookieAccept" type="button">Прийняти</button>
+      <button class="btn btn--ghost" id="cookieClose" type="button">Закрити</button>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрити">✕</button>
+      <h2 class="modal__title" id="modalTitle">Отримати конспект</h2>
+
+      <form class="modal__form" id="modalForm" novalidate>
+        <label class="form__label" for="modalEmail">Email</label>
+        <input class="form__input" id="modalEmail" name="email" type="email" placeholder="name@example.com" required>
+        <p class="form__hint form__hint--error" id="modalEmailError" aria-live="polite"></p>
+
+        <button class="btn btn--primary btn--full" type="submit">Надіслати</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
