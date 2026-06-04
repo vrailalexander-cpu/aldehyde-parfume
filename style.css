@@ -185,7 +185,7 @@ summary:focus-visible{
 }
 
 .brand__text{
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: .2px;
   color: var(--heading);
   font-size: 14px;
@@ -906,7 +906,7 @@ code{
   border-radius: 999px;
   background: rgba(255,255,255,.08);
   border: 1px solid rgba(255,255,255,.10);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 /* =========================
